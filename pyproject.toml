@@ -1,0 +1,20 @@
+[project]
+name = "pdf-masker"
+version = "0.1.0"
+description = "Local PDF PII masking app (Qt/PySide6 + PyMuPDF + gliner model)"
+requires-python = ">=3.10"
+dependencies = ["pyside6>=6.6", "pymupdf>=1.23", "gliner>=0.2"]
+
+[project.scripts]
+pdf-masker = "pdf_masker.gui:main"
+
+[build-system]
+requires = ["setuptools >= 77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.black]
+line-length = 79
